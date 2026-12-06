@@ -1,29 +1,6 @@
-
 /* PAGE BACKGROUND */
 body {
     background: url("https://i.pinimg.com/1200x/92/7d/b2/927db2c4553c367b34b2afc66e6fcf2c.jpg") center center fixed !important;
     background-size: cover !important;
     background-repeat: no-repeat !important;
-}
-
-/* MAIN PANEL - SEMI TRANSPARENT */
-div.container.main {
-    background: rgba(235, 225, 210, 0.65) !important;
-    border: none !important;
-    box-shadow: none !important;
-}
-
-/* LEFT CONTENT COLUMN */
-.col-md-9 {
-    background: transparent !important;
-}
-
-/* RIGHT CONTENT COLUMN */
-.col-md-3 {
-    background: transparent !important;
-}
-
-/* SIDE BOXES */
-.panel {
-    background: rgba(235, 225, 210, 0.65) !important;
 }
