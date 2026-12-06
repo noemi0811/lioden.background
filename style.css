@@ -2,3 +2,14 @@ body {
     background: url("https://i.pinimg.com/1200x/92/7d/b2/927db2c4553c367b34b2afc66e6fcf2c.jpg") center center fixed no-repeat !important;
     background-size: cover !important;
 }
+
+/* RESTORE ORIGINAL LIODEN PANELS */
+.container.main,
+.col-md-9,
+.col-md-3,
+.panel {
+    background: revert !important;
+    background-color: revert !important;
+    border: revert !important;
+    box-shadow: revert !important;
+}
